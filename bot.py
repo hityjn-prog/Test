@@ -32,7 +32,7 @@ from telegram.ext import (
 import ff
 
 # ============================ Config ============================
-BOT_TOKEN = "7373420615:9257511243:AAGfmmJWI3kb43xP2uWfL4rIUUVfzcUY_Xc"
+BOT_TOKEN = "9257511243:AAGfmmJWI3kb43xP2uWfL4rIUUVfzcUY_Xc"
 ADMIN_ID = 7373420615
 
 MAX_IDS_PER_USER = 10          # max IDs per user
