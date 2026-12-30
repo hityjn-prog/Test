@@ -310,7 +310,7 @@ def login_account(uid, password_hash, region=REGION, tries=3):
 def like_profile(jwt, target_id, region=REGION, release_version="OB56"):
     """POST /LikeProfile -> HTTP status (200 = done)."""
     payload = build_proto({1: int(target_id), 2: region})
-    body = base64.b64encode(aes_encrypt(payload))
+    body = aes_encrypt(payload)
     hdr = {
         "User-Agent": UA_UNITY, "Accept": "*/*", "Accept-Encoding": "deflate, gzip",
         "X-GA-SV": str(int(time.time())), "Authorization": "Bearer " + jwt,
